@@ -1,0 +1,460 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fffdfd;
+    color: #333;
+}
+
+
+/* =========================
+   HEADER / NAVIGATION
+========================= */
+
+header {
+    background-color: #00695c;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 60px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #BFD4DA;
+}
+
+
+/* =========================
+   DOCTOR LOGIN BUTTON
+========================= */
+
+.doctor-login {
+    background-color: #1E3A5F;
+    color: white !important;
+
+    padding: 6px 12px;
+    border-radius: 4px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: background-color 0.3s ease;
+}
+
+.doctor-login:hover {
+    background-color: #BFD4DA;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    width: 100%;
+    min-height: 450px;
+
+    padding: 80px 20px;
+
+    background-color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   APPOINTMENT BUTTON
+========================= */
+
+.button {
+    display: inline-block;
+
+    background-color: #00897b;
+    color: white;
+
+    padding: 12px 25px;
+
+    text-decoration: none;
+    border-radius: 5px;
+
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #00695c;
+}
+
+
+/* =========================
+   DOCTORS SECTION
+========================= */
+
+.doctors {
+    text-align: center;
+
+    padding: 50px;
+
+    background-color: #f5f7f7;
+}
+
+.doctors h2 {
+    font-size: 32px;
+    color: #00695c;
+    margin-bottom: 25px;
+}
+
+.doctor-card {
+    display: inline-block;
+
+    width: 200px;
+    margin: 15px;
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+
+    overflow: hidden;
+
+    vertical-align: top;
+}
+
+.doctor-card img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+}
+
+.doctor-card h3 {
+    margin: 15px 0 8px;
+}
+
+.doctor-card p {
+    margin-bottom: 10px;
+    color: #666;
+}
+
+
+/* =========================
+   LOCATION SECTION
+========================= */
+
+.location {
+    text-align: center;
+
+    padding: 70px 40px;
+
+    background-color: white;
+}
+
+.location h2 {
+    font-size: 34px;
+    color: #00695c;
+
+    margin-bottom: 10px;
+}
+
+.location-intro {
+    color: #666;
+
+    margin-bottom: 40px;
+}
+
+
+/* =========================
+   MAP + LOCATION INFO
+========================= */
+
+.location-container {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    gap: 40px;
+
+    align-items: stretch;
+}
+
+.map {
+    flex: 2;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.map iframe {
+    display: block;
+
+    width: 100%;
+    height: 400px;
+
+    border: 0;
+}
+
+.location-info {
+    flex: 1;
+
+    text-align: left;
+
+    padding: 25px;
+
+    background-color: #f5f7f7;
+
+    border-radius: 10px;
+}
+
+.location-info h3 {
+    color: #00695c;
+
+    margin-bottom: 25px;
+}
+
+.location-info p {
+    color: #555;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    padding: 20px;
+
+    background-color: #00695c;
+
+    color: white;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+
+        gap: 20px;
+
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+
+
+
+    .hero {
+        min-height: 400px;
+
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .doctors {
+        padding: 40px 20px;
+    }
+
+    .location {
+        padding: 50px 20px;
+    }
+
+    .location-container {
+        flex-direction: column;
+    }
+
+    .map {
+        width: 100%;
+    }
+
+    .location-info {
+        width: 100%;
+    }
+}
+.login-dropdown {
+    position: relative;
+}
+
+.doctor-login {
+    background-color: #1E3A5F;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    padding: 8px 14px;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.doctor-login:hover {
+    background-color: #152B46;
+}
+
+.login-menu {
+    display: none;
+
+    position: absolute;
+
+    top: 45px;
+    right: 0;
+
+    width: 260px;
+
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+    z-index: 999;
+}
+
+.login-menu.show {
+    display: block;
+}
+
+.login-menu h3 {
+    color: #00695c;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.login-menu input {
+    width: 100%;
+
+    padding: 10px;
+
+    margin-bottom: 12px;
+
+    border: 1px solid #C9DDE3;
+
+    border-radius: 5px;
+
+    background-color: #F4F8F9;
+
+    font-family: inherit;
+}
+.login-submit {
+    width: 100%;
+    padding: 10px;
+    border: none;
+
+    border-radius: 5px;
+
+    background-color: #00695c;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.login-submit:hover {
+    background-color: #004D40;
+}
+.login-links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+    font-size: 5px;
+}
+
+.login-links a {
+    color: #00695c;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-links a:hover {
+    color: #004D40;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+

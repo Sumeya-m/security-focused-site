@@ -1,0 +1,241 @@
+
+    * { 
+        margin: 0; 
+        padding: 0;
+        box-sizing: border-box; } 
+        body{ 
+            font-family: "Segoe UI", Arial, sans-serif; 
+            background-color: #fffdfd; 
+            color: #333;
+         }
+     /* ========================= HEADER ========================= */ 
+     header { 
+        background-color: #00695c; 
+        color: white;
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;
+         padding: 18px 60px; 
+        } 
+        .logo { 
+            font-size: 28px; 
+            font-weight: bold; 
+        } 
+        .doctor-info {
+             display: flex;
+              align-items: center;
+              gap: 20px;
+             } 
+        .doctor-name { 
+         font-size: 16px; 
+         font-weight: 600;
+         } 
+         .logout-btn { 
+            background-color: #1E3A5F; 
+            color: white; 
+            border: none;
+             border-radius: 5px; 
+             padding: 8px 14px; 
+             font-family: inherit; 
+             font-size: 15px; 
+             font-weight: 600; 
+             cursor: pointer;
+              transition: background-color 0.3s ease;
+             } 
+             .logout-btn:hover { 
+                background-color: #152B46;
+             } 
+             /* ========================= DASHBOARD ========================= */ 
+             .dashboard { 
+                width: 90%; 
+                max-width: 1200px;
+                margin: 50px auto;
+                } 
+                .dashboard-heading { 
+                    margin-bottom: 35px;
+                 } 
+                 .dashboard-heading h1 { 
+                    font-size: 36px; 
+                    color: #00695c;
+                    margin-bottom: 8px;
+                    } 
+                    .dashboard-heading p { 
+                    color: #666; 
+                    font-size: 17px;
+                 } 
+                 /* ========================= SUMMARY CARDS ========================= */ 
+                 .summary { 
+                    display: grid; 
+                    grid-template-columns: repeat(3, 1fr);
+                     gap: 20px; 
+                     margin-bottom: 35px;
+                     } 
+                     .summary-card {
+                         background-color: white;
+                          padding: 25px; 
+                          border-radius: 10px;
+                           box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+                            border-left: 5px solid #00695c;
+                         }
+                          .summary-card h3 {
+                             color: #666;
+                              font-size: 15px; 
+                              margin-bottom: 12px;
+                             } 
+                             .summary-card .number {
+                                 color: #00695c; 
+                                 font-size: 32px;
+                                  font-weight: bold;
+                                 } 
+                                 /* ========================= MAIN DASHBOARD CONTENT ========================= */
+                                  .dashboard-content {
+                                     display: grid;
+                                      grid-template-columns: 2fr 1fr;
+                                       gap: 30px;
+                                     } /* ========================= APPOINTMENTS ========================= */ 
+                                     .appointments {
+                                         background-color: white;
+                                          padding: 30px;
+                                           border-radius: 10px; 
+                                           box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1); 
+                                        } 
+                                        .section-heading { 
+                                            display: flex; 
+                                            justify-content: space-between;
+                                             align-items: center;
+                                              margin-bottom: 25px;
+                                             } 
+                                             .section-heading h2 { 
+                                                color: #00695c;
+                                                 font-size: 25px; 
+                                                } 
+                                                .section-heading span { 
+                                                    color: #666; 
+                                                    font-size: 14px;
+                                                 } 
+                                                 /* Appointment card */ 
+                                                 .appointment-card {
+                                                     display: flex;
+                                                      align-items: center;
+                                                       gap: 20px;
+                                                        padding: 18px; 
+                                                        margin-bottom: 15px; 
+                                                        border: 1px solid #C9DDE3; 
+                                                        border-radius: 8px; 
+                                                        background-color: #F4F8F9;
+                                                     } 
+                                                     .appointment-time {
+                                                         min-width: 70px; 
+                                                         text-align: center;
+                                                          color: #1E3A5F;
+                                                         } 
+                                                         .appointment-time strong { 
+                                                            display: block; 
+                                                            font-size: 19px;
+                                                         } 
+                                                         .appointment-time span {
+                                                             font-size: 13px; 
+                                                             color: #666;
+                                                             } 
+                                                             .patient-info { 
+                                                                flex: 1; 
+                                                            } 
+                                                            .patient-info h3 { 
+                                                                margin-bottom: 5px;
+                                                                 color: #333;
+                                                                 } 
+                                                                 .patient-info p { 
+                                                                    color: #00695c;
+                                                                     margin-bottom: 5px; 
+                                                                    } .patient-info small { 
+                                                                   color: #777; 
+                                                                } 
+                                                                /* Appointment status */ 
+                                                                .status {
+                                                                     padding: 6px 12px;
+                                                                      border-radius: 15px; 
+                                                                      font-size: 12px;
+                                                                       font-weight: bold;
+                                                                     }
+                                                                      .pending { 
+                                                                        background-color: #fff3cd;
+                                                                         color: #856404;
+                                                                         } 
+                                                                         .confirmed { 
+                                                                            background-color: #d4edda; 
+                                                                            color: #155724;
+                                                                         } 
+                                                                         /* ========================= CALENDAR ========================= */ 
+                                                                         .calendar {
+                                                                             background-color: white; 
+                                                                             padding: 25px;
+                                                                              border-radius: 10px; 
+                                                                              box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+                                                                               height: fit-content;
+                                                                             } 
+                                                                             .calendar h2 { 
+                                                                                color: #00695c;
+                                                                                 text-align: center;
+                                                                                  font-size: 22px; 
+                                                                                  margin-bottom: 25px; 
+                                                                                } 
+                                                                                .calendar-navigation { 
+                                                                                    display: flex; 
+                                                                                    justify-content: space-between; 
+                                                                                    align-items: center; 
+                                                                                    margin-bottom: 20px;
+                                                                                 } 
+                                                                                 .calendar-navigation button { 
+                                                                                    border: none; 
+                                                                                    background-color: #1E3A5F; 
+                                                                                    color: white; 
+                                                                                    width: 32px;
+                                                                                     height: 32px;
+                                                                                      border-radius: 5px;
+                                                                                       cursor: pointer; 
+                                                                                       font-size: 16px;
+                                                                                     } 
+                                                                                     .calendar-navigation button:hover { 
+                                                                                        background-color: #152B46;
+                                                                                     } 
+                                                                                     /* Weekdays */ 
+                                                                                     .weekdays, .calendar-days { 
+                                                                                        display: grid;
+                                                                                        grid-template-columns: repeat(7, 1fr);
+                                                                                         text-align: center;
+                                                                                          gap: 5px; 
+                                                                                        } .weekdays { 
+                                                                                        margin-bottom: 10px; 
+                                                                                    } 
+                                                                                    .weekdays span { 
+                                                                                        font-size: 12px;
+                                                                                         color: #666; 
+                                                                                         font-weight: bold;
+                                                                                         } 
+                                                                                         /* Calendar days */ 
+                                                                                         .calendar-days span { 
+                                                                                            padding: 9px 4px; 
+                                                                                            border-radius: 5px; 
+                                                                                            cursor: pointer; 
+                                                                                            font-size: 14px;
+                                                                                         } 
+                                                                                         .calendar-days span:hover { 
+                                                                                            background-color: #F4F8F9;
+                                                                                         }
+                                                                                          .calendar-days .today { 
+                                                                                            background-color: #00695c;
+                                                                                             color: white;
+                                                                                              font-weight: bold;
+                                                                                             } 
+                                                                                             .calendar-days .has-appointment {
+                                                                                                 border: 2px solid #1E3A5F;
+                                                                                                  font-weight: bold;
+                                                                                                 }
+                                                                                                  /* ========================= FOOTER ========================= */ 
+                                                                                                  footer {
+                                                                                                     text-align: center;
+                                                                                                      padding: 20px;
+                                                                                                       background-color: #00695c; 
+                                                                                                       color: white;
+                                                                                                        margin-top: 50px;
+                                                                                                  } 

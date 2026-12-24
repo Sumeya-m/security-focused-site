@@ -1,0 +1,161 @@
+
+<!Doctype html> 
+<html lan='en'>
+
+
+<head> 
+    <meta charset="Utf-8">
+
+   
+<meta name="viewport" content="width=device-width, initial scale=1.0">
+
+     <title> "Barwaaqo hospital" </title>
+
+<link rel="stylesheet" href= "style.css">
+</head>
+
+<body> 
+    <header>
+        <div class="logo">Barwaaqo Hospital</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="Appointment.html">Appointment</a>
+            <a href="#">Careers</a>
+            <a href="#">Blog</a>
+            <div class="login-dropdown">
+
+                <button class="doctor-login" onclick="toggleLogin()">
+                 Login 
+                </button>
+             <div class="login-menu" id="loginMenu">
+             <h3>Doctor Login</h3>
+             <form action="/doctor-login" method="POST">
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Email"
+                    required>
+            
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Password"
+                    minlength="12"
+                    required>
+                    <button type="submit" class="login-submit">
+                        Login
+                    </button>
+                    
+                    </form>
+                    
+                    <div class="login-links">
+                        <a href="sighnup.html">Register</a>
+                        <a href="forgot-password.html">Forgot password?</a>
+                    </div>
+            
+            </form>
+
+        </div>
+           </div>
+            
+        </nav>
+    </header>
+    <section class="hero">
+    <h1>Ku soo dhawoow Isbitaalka Barwaaqo</h1>
+
+    <p>
+        Waxaan bixinaa adeegyo caafimaad leh iyo daryeel lagu kalsoonaan karo.
+    </p>
+    <a href="appointment.html" class="button">Ballan Qabso</a>
+
+</section>
+<section class="doctors">
+    <h2>Dhakhaatiirteena</h2>
+
+    <div class="doctor-card">
+        <img src="sahra.png" alt=" Dr sahra">
+        <h3>Dr. Sahra Nuur</h3>
+        <p>Dhakhtar Guud</p>
+        <p>Khibrad: 10 sano</p>
+    </div>
+
+    <div class="doctor-card">
+        <img src="warsame.png" alt="Dr Warsame">
+        <h3>Dr. Warsame</h3>
+        <p>Dhakhtarka Carruurta</p>
+        <p>Khibrad: 5 sano</p>
+    </div>
+
+    <div class="doctor-card">
+        <img src="Ayaan.png" alt="Dr Ayaan">
+        <h3>Dr. Ayaan Xasan</h3>
+        <p>Dhakhtarka Haweenka</p>
+        <p>Khibrad: 11 sano</p>
+    </div>
+</section>
+<section class="location">
+
+    <h2>Nala Soo Xiriir</h2>
+
+    <p class="location-intro">
+        Booqo Isbitaalka Barwaaqo oo hel daryeel caafimaad
+        oo la isku halayn karo.
+    </p>
+
+    <div class="location-container">
+
+        <div class="map">
+            <iframe
+                src="https://www.google.com/maps?q=2.0398148,45.302536&output=embed"
+                width="100%"
+                height="400"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+
+        <div class="location-info">
+
+            <h3>Macluumaadka Goobta</h3>
+
+            <p>
+                <strong>📍 Cinwaan</strong><br>
+                Wadada Rajab Tayyip Erdogan, Mogadishu
+            </p>
+
+            <p>
+                <strong>📞 Telefoon</strong><br>
+                +252 XX XXX XXXX
+            </p>
+
+            <p>
+                <strong>✉️ Email</strong><br>
+                info@barwaaqohospital.com
+            </p>
+            <p>
+                <strong>🕐 Saacadaha</strong><br>
+                24/7
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>2026 Barwaaqo Hospital. All Rights Reserved.</p>
+
+</footer>
+<script>
+    function toggleLogin() {
+        const menu = document.getElementById("loginMenu");
+    
+        menu.classList.toggle("show");
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<html>
+    <html lang="en">
+         <head> 
+            <meta charset="UTF-8"> 
+            <meta name="viewport" 
+            content="width=device-width, initial-scale=1.0"> 
+            <title>Doctor Dashboard - Barwaaqo Hospital</title> 
+            <link rel="stylesheet" href="doctor-dashboard.css">
+         </head
+         > <body> 
+            <!-- Header --> 
+             <header>
+                 <div class="logo">Barwaaqo Hospital</div>
+                  <div class="doctor-info"> 
+                    <span>Dr. Sahra Nuur</span>
+                    <form action="/doctor-logout" method="POST">
+                        <button type="submit" class="logout-btn">Logout</button>
+                    </form>                    </div>
+                 </header>
+                  <!-- Main Dashboard --> 
+                   <main class="dashboard"> 
+                    <!-- Welcome Section --> 
+                     <section class="welcome"> 
+                        <h1>Doctor Dashboard</h1> 
+                        <p>Welcome back, <strong>Dr. Sahra Nuur</strong></p> </section> 
+                        <!-- Dashboard Cards --> 
+                         <section class="stats">
+                             <div class="stat-card">
+                                 <h3>Today's Appointments</h3> 
+                                 <p>5</p>
+                                 </div>
+                                 <div class="stat-card">
+                                     <h3>Upcoming Appointments</h3> 
+                                     <p>12</p> 
+                                    </div> 
+                                    <div class="stat-card">
+                                         <h3>Pending Appointments</h3>
+                                          <p>3</p> 
+                                        </div>
+                                        </section>
+                                         <!-- Main Content -->
+                                          <section class="dashboard-content"> 
+                                            <!-- Appointments --> 
+                                             <div class="appointments"> 
+                                                <div class="section-title"> 
+                                                    <h2>My Appointments</h2>
+                                                     <span>Dr. Sahra Nuur</span> 
+                                                    </div> 
+                                                    <div class="appointment-list">
+                                                         <div class="appointment-card">
+                                                             <div class="appointment-time">
+                                                                 <strong>10:00</strong> 
+                                                                 <span>AM</span>
+                                                                 </div>
+                                                                 <div class="patient-info"> 
+                                                                    <h3>Echo_</h3> 
+                                                                    <p>General consultation</p>
+                                                                     <small>Phone: 0749 XXX XXXX</small> 
+                                                                    </div> <span class="status pending">Pending</span> 
+                                                                </div> 
+                                                                <div class="appointment-card"> 
+                                                                    <div class="appointment-time">
+                                                                         <strong>11:30</strong>
+                                                                          <span>AM</span> 
+                                                                        </div> 
+                                                                        <div class="patient-info"> 
+                                                                            <h3>Example Patient</h3> 
+                                                                            <p>Follow-up appointment</p> 
+                                                                            <small>Phone: 07XX XXX XXXX</small> 
+                                                                        </div> 
+                                                                        <span class="status confirmed">Confirmed</span> 
+                                                                    </div>
+                                                                     <div class="appointment-card"> 
+                                                                        <div class="appointment-time"> 
+                                                                            <strong>02:00</strong> 
+                                                                            <span>PM</span>
+                                                                         </div>
+                                                                          <div class="patient-info">
+                                                                             <h3>Example Patient</h3> 
+                                                                             <p>Medical consultation</p> 
+                                                                             <small>Phone: 07XX XXX XXXX</small> 
+                                                                            </div> 
+                                                                            <span class="status pending">Pending</span> 
+                                                                        </div>
+                                                                     </div> 
+                                                                    </div> 
+                                                                    <!-- Calendar --> 
+                                                                     <aside class="calendar">
+                                                                         <div class="calendar-header">
+                                                                             <button>&lt;</button> 
+                                                                             <h2>August 2026</h2> 
+                                                                             <button>&gt;</button>
+                                                                             </div> 
+                                                                             <div class="weekdays"> 
+                                                                                <span>Sun</span>
+                                                                                 <span>Mon</span>
+                                                                                 <span>Tue</span> 
+                                                                                 <span>Wed</span> 
+                                                                                 <span>Thu</span> 
+                                                                                 <span>Fri</span>
+                                                                                  <span>Sat</span>
+                                                                                 </div>
+                                                                                  <div class="days">
+                                                                                     <span class="empty"></span>
+                                                                                      <span class="empty"></span> 
+                                                                                      <span class="empty"></span> 
+                                                                                      <span class="empty"></span> 
+                                                                                      <span>1</span>
+                                                                                     <span>2</span>
+                                                                                     <span>3</span> 
+                                                                                     <span>4</span> 
+                                                                                     <span>5</span>
+                                                                                     <span>6</span>
+                                                                                     <span>7</span> 
+                                                                                     <span>8</span>
+                                                                                      <span>9</span> 
+                                                                                      <span>10</span>
+                                                                                       <span>11</span> 
+                                                                                       <span>12</span>
+                                                                                        <span>13</span>
+                                                                                     <span>14</span> 
+                                                                                     <span>15</span> 
+                                                                                     <span>16</span>
+                                                                                     <span>17</span> 
+                                                                                     <span>18</span>
+                                                                                      <span>19</span> 
+                                                                                     <span>20</span>
+                                                                                     <span>21</span>
+                                                                                     <span>22</span>
+                                                                                     <span>23</span> 
+                                                                                     <span>24</span>
+                                                                                      <span>25</span> 
+                                                                                      <span>26</span>
+                                                                                       <span>27</span> 
+                                                                                       <span>28</span> 
+                                                                                       <span>29</span> 
+                                                                                       <span class="today">30</span>
+                                                                                        <span>31</span>
+                                                                                     </div> 
+                                                                                    </aside> 
+                                                                                </section>
+                                                                             </main>
+                                                                              <!-- Footer -->
+                                                                                <footer>
+                                                                                     <p>© 2026 Barwaaqo Hospital. All Rights Reserved.</p> 
+                                                                                </footer>
+                                                                                     </body>
+
+                                  
